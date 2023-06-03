@@ -1,0 +1,5 @@
+# Kali
+. ~/.kalirc
+
+. ~/.blockrc 
+
