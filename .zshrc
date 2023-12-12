@@ -1,20 +1,22 @@
-# ACAD 
-. ~/.acadrc
+# export TERM="xterm-color"
+# export CLICOLOR=1
+# export LSCOLORS=ExGxCxDxCxegedabagaced
 
 # Kali
 . ~/.kalirc
 
-# Vim like block cursor
+# Vim like cursor
 . ~/.blockrc
 
-# FZF color settings
-export FZF_DEFAULT_OPTS=$FZF_DEFAULT_OPTS' --color=fg:#c8d3f5,bg:#1e2030,hl:#c8d3f5 --color=fg+:#c8d3f5,bg+:#1e2030,hl+:#c8d3f5 --color=info:#545c7e,prompt:#c099ff,pointer:#c099ff --color=marker:#87ff00,spinner:#c099ff,header:#c8d3f5'
+export PATH="/home/nabelanet/.cargo/bin/:$PATH"
+export PATH="/home/nabelanet/.local/bin/:$PATH"
 
-if [[ "$OSTYPE" == "darwin"* ]]; then
-  export PATH="/opt/homebrew/bin:$PATH"
-  export PATH="/Users/nicolasabelanet/.local/bin:$PATH"
-fi
-
-bindkey -s ^f "^ctmux-sessions\n"
-
-
+export FZF_DEFAULT_OPTS="
+  --color=fg:#c0caf5,bg:#1a1b26,hl:#bb9af7
+	--color=fg+:#c0caf5,bg+:#1a1b26,hl+:#7dcfff
+	--color=info:#7aa2f7,prompt:#7dcfff,pointer:#7dcfff 
+	--color=marker:#9ece6a,spinner:#9ece6a,header:#9ece6a
+  --cycle 
+  --border=rounded 
+  --info=inline-right
+"
