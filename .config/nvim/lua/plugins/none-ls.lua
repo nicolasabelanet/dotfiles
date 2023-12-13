@@ -15,6 +15,11 @@ return {
         nls.builtins.formatting.autopep8,
         nls.builtins.formatting.stylua,
         nls.builtins.formatting.eslint_d,
+        nls.builtins.formatting.prettier.with({
+          filetypes = {
+            "html",
+          },
+        }),
         nls.builtins.formatting.clang_format.with({
           filetypes = {
             "javascript",
