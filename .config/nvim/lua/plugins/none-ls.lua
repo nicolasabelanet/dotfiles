@@ -13,9 +13,10 @@ return {
 			root_dir = require("null-ls.utils").root_pattern(".git"),
 			sources = {
 				nls.builtins.formatting.autopep8,
+				nls.builtins.formatting.autoflake,
+				nls.builtins.formatting.isort,
 				nls.builtins.formatting.stylua,
 				nls.builtins.formatting.eslint_d,
-				nls.builtins.formatting.isort,
 				nls.builtins.formatting.prettierd.with({
 					filetypes = {
 						"html",
