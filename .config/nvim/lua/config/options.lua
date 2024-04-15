@@ -4,4 +4,3 @@
 
 -- formatting
 vim.g.autoformat = false
-

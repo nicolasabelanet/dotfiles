@@ -20,3 +20,7 @@ export FZF_DEFAULT_OPTS="
   --border=rounded 
   --info=inline-right
 "
+
+[ -f ~/.fzf.zsh ] && source ~/.fzf.zsh
+
+eval "$(zoxide init --cmd cd zsh)"
