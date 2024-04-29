@@ -16,3 +16,7 @@ end, { desc = "Lazygit (root dir)" })
 -- better up/down
 vim.keymap.set("n", "<C-u>", "<C-u>zz", { desc = "Move a half page screen up" })
 vim.keymap.set("n", "<C-d>", "<C-d>zz", { desc = "Move a half page screen down" })
+
+-- unset shift-h/shift-l
+vim.keymap.del("n", "<S-l>")
+vim.keymap.del("n", "<S-h>")
