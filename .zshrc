@@ -21,6 +21,11 @@ export FZF_DEFAULT_OPTS="
   --info=inline-right
 "
 
+alias vim=nvim
+alias vi=nvim
+export EDITOR=nvim
+
 [ -f ~/.fzf.zsh ] && source ~/.fzf.zsh
 
 eval "$(zoxide init --cmd cd zsh)"
+fpath+=${ZDOTDIR:-~}/.zsh_functions
