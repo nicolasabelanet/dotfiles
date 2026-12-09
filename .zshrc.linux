@@ -1,0 +1,5 @@
+# ~/.zshrc.linux — Linux-only setup, sourced by ~/.zshrc
+#
+# Nothing needed yet: ~/.librc already finds plugins in /usr/share and sets up
+# dircolors, and ~/.zshrc adds ~/.cargo/bin and ~/.local/bin when they exist.
+# Put Linux-specific PATH entries, aliases, etc. here.

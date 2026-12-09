@@ -1,0 +1,5 @@
+# ~/.zshrc.macos — macOS-only setup, sourced by ~/.zshrc
+
+# Homebrew (Apple Silicon). Shared user dirs are added in front of this by ~/.zshrc.
+typeset -U path
+path=(/opt/homebrew/bin(N) $path)
